@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #DBE4C9;">
+    <form>
+        <fieldset style="border-color: #f5f5f5; 
+                        width: 400px; 
+                        border-radius: 5px; 
+                        background: #FFFFF0; 
+                        box-shadow: inset -2px -2px 3px brown; 
+                        backdrop-filter: blur(20px);
+                        -webkit-backdrop-filter: blur(20px);
+                        margin-left: 34%; 
+                        margin-top: 10%;
+                        justify-content: center;
+                        align-items: center;
+                        border: none">
+            <table style="padding-left: 2%; padding-right: 2%; font-size: large; font-family: cascadia code">
+                <tr>
+                    <td colspan="2" style="text-align: center; padding-bottom: 5px; font-family: consolas; "><h2><b>&nbsp; XongS's Calculator</b><h2></h2></td>
+                </tr>
+                <tr>
+                    <td style="width: 90px;">Input X </td>
+                    <td><input type="number" id="box1" 
+                        style="width: 270px; height: 30px; background-color: #BCA88D; 
+                        color: #3E3F29; border: none; border-radius: 4px;"></td>
+                </tr>
+                <tr><td></td></tr>
+                <tr>
+                    <td style="width: 90px;">Input Y </td>
+                    <td><input type="number" id="box2" style="width: 270px; height: 30px; 
+                    background-color: #BCA88D; color: #3E3F29; border: none; border-radius: 4px;"></td>
+                </tr>
+                <tr><td></td></tr>
+                <tr>
+                    <td style="width: 90px;">Result </td>
+                    <td><input type="number" id="Hasil" style="width: 270px; height: 30px; 
+                    background-color: #D3DAD9; color: #37353E; border: none; border-radius: 4px;"></td>
+                </tr>
+                <tr><td></td></tr>
+                <tr><td></td>
+                    <td><input type="button" value="+" onclick="calcSum()" 
+                        style="width: 30%; height: 30px; font-weight: bold;  
+                        background-color: #7D8D86; color:#F1F0E4; 
+                        border-radius: 4px; border: none;"> 
+                        <input type="button" value=":" onclick="calcDevide()" 
+                        style="width: 30%; height: 30px; font-weight: bold;
+                        background-color: #7D8D86; color:#F1F0E4; 
+                        border-radius: 4px; border: none;">
+                        <input type="button" value="x" onclick="calcMultiply()" 
+                        style="width: 30%; height: 30px; font-weight: bold;
+                        background-color: #7D8D86; color:#F1F0E4; 
+                        border-radius: 4px; border: none;"></td>
+                </tr>
+                <tr></tr>
+                <tr><td></td>
+                    <td style="padding-bottom: 4px;"><input type="button" value="-" onclick="calcSubst()" 
+                        style="width: 30%; height: 30px; font-weight: bold;
+                        background-color: #7D8D86; color:#F1F0E4; 
+                        border-radius: 4px; border: none;"> 
+                        <input type="button" value="%" onclick="calcMod()" 
+                        style="width: 30%; height: 30px; font-weight: bold;
+                        background-color: #7D8D86; color:#F1F0E4; 
+                        border-radius: 4px; border: none;">
+                        <input type="button" value="^Y" onclick="calcExpon()" 
+                        style="width: 30%; height: 30px; font-weight: bold;
+                        background-color: #7D8D86; color:#F1F0E4; 
+                        border-radius: 4px; border: none;"></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+
+    <script>
+        function calcSum() {
+            let box1 = document.getElementById("box1").value;
+            let box2 = document.getElementById("box2").value;
+            let sum = Number(box1) + Number(box2);
+            document.getElementById("Hasil").value = sum;
+        }
+        function calcSubst() {
+            let box1 = document.getElementById("box1").value;
+            let box2 = document.getElementById("box2").value;
+            let sum = Number(box1) - Number(box2);
+            document.getElementById("Hasil").value = sum;
+        }
+        function calcMultiply() {
+            let box1 = document.getElementById("box1").value;
+            let box2 = document.getElementById("box2").value;
+            let sum = Number(box1) * Number(box2);
+            document.getElementById("Hasil").value = sum;
+        }
+        function calcDevide() {
+            let box1 = document.getElementById("box1").value;
+            let box2 = document.getElementById("box2").value;
+            let sum = Number(box1) / Number(box2);
+            document.getElementById("Hasil").value = sum;
+        }
+        function calcMod() {
+            let box1 = document.getElementById("box1").value;
+            let box2 = document.getElementById("box2").value;
+            let sum = Number(box1) % Number(box2);
+            document.getElementById("Hasil").value = sum;
+        }
+        function calcExpon() {
+            let box1 = document.getElementById("box1").value;
+            let box2 = document.getElementById("box2").value;
+            let sum = Number(box1) ** Number(box2);
+            document.getElementById("Hasil").value = sum;
+        }
+    </script>
+</body>
+</html>
